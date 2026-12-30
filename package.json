@@ -44,7 +44,7 @@
         "url": "https://github.com/trojs/openapi-dereference"
     },
     "engines": {
-        "node": ">= 20"
+        "node": ">= 22"
     },
     "keywords": [
         "openapi",
