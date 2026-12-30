@@ -15,7 +15,7 @@
         "lint:types": "tsc --noEmit --project tsconfig.json --skipLibCheck",
         "test": "node --test --experimental-test-coverage --test-reporter=spec --test-reporter=lcov --test-reporter-destination=stdout --test-reporter-destination=./coverage/lcov.info",
         "test:watch": "node --watch --test --experimental-test-coverage --test-reporter=spec --test-reporter=lcov --test-reporter-destination=stdout --test-reporter-destination=./coverage/lcov.info",
-        "cpd": "node_modules/jscpd/bin/jscpd src",
+        "cpd": "jscpd src",
         "vulnerabilities": "npm audit --omit=dev"
     },
     "type": "module",
@@ -31,11 +31,11 @@
     "module": "src/index.js",
     "types": "src/types.d.ts",
     "devDependencies": {
-        "@trojs/lint": "^0.4.0",
+        "@trojs/lint": "^0.5.0",
         "@types/node": "^26.0.0",
         "eslint": "^10.0.0",
         "globals": "^17.0.0",
-        "jscpd": "^4.0.0",
+        "jscpd": "^5.0.0",
         "json-schema": "^0.4.0",
         "typescript": "^6.0.0"
     },
